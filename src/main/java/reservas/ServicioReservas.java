@@ -1,3 +1,4 @@
+
 package reservas;
 
 import java.time.LocalDateTime;
@@ -82,5 +83,14 @@ public class ServicioReservas {
         return true;
     }
 
-    // HU-02 · Cancelar una reserva: el método se agrega aquí, siguiendo especificacion/HU-02-cancelar.
+    /** Cancela una reserva usando su número de identificación. */
+    public void cancelar(int idReserva) {
+        Reserva reserva = buscar(idReserva);
+
+        if (reserva == null) {
+            throw new IllegalArgumentException("La reserva no existe");
+        }
+
+        reservas.remove(reserva);
+    }
 }
