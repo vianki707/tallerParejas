@@ -10,4 +10,4 @@ Criterios de aceptación
   
 ## Fuera de alcance
 
-- [COMPLETAR: algo que esta historia NO incluye]
+- Que un docente o administrador cancele reservas de un estudiante.
